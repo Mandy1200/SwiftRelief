@@ -1,24 +1,31 @@
-### Swift Relief - System Requirements (JavaScript/Node.js)
+### Swift Relief - System Requirements & Core Technologies
 
-Since this project is built with Next.js, we primarily use 'package.json'. 
-However, here is a simplified list of the core engines powering the system:
+Swift Relief is a modern, high-performance web application built with a JavaScript/Node.js stack.
+Below is the definitive list of engines and frameworks powering the Ground Control Station (GCS).
 
-[RUNTIME]
-- Node.js >= 18.0.0 (The brain that runs the code)
-- NPM >= 9.0.0 (The tool that downloads the parts)
+[RUNTIME REQUIREMENTS]
+- Node.js >= 18.0.0 (The core processing brain)
+- NPM >= 9.0.0      (The package management tool)
 
-[CORE DEPENDENCIES]
-- next (v15.5.3)           : Main Framework
-- react (v19.1.0)          : UI Engine
-- framer-motion (v12.0)    : High-speed animations
-- leaflet (v1.9.4)         : Digital Map Engine
-- react-leaflet (v5.0)     : Map Connector
-- firebase (v12.10)        : Cloud Database & Login
-- serialport (v13.0)       : Physical Hardware Link
-- sonner (v2.0)            : Notification System
-- tailwindcss (v4.0)       : Visual Styling
+[CORE DEPENDENCIES & ENGINES]
+- next (v15.5.3)           : Main React Framework (Handles Server & Client)
+- react (v19.1.0)          : UI Component Engine
+- framer-motion (v12.0)    : High-speed cinematic animation engine
+- leaflet (v1.9.4)         : Interactive Digital Map Engine (Tactical View)
+- react-leaflet (v5.0)     : React integration for Leaflet mapping
+- firebase (v12.10)        : Cloud Database, Log Syncing, and Authentication
+- serialport (v13.0)       : Physical Hardware Bridge for Drone Telemetry
+- sonner (v2.0)            : Toast Notification & Alert System
+- tailwindcss (v4.0)       : Intelligent CSS Styling & UI Formatting
 
-[HOW TO INSTALL]
+[EXTERNAL APIs / INTEGRATIONS]
+- OpenRouteService (ORS)   : Provides ground-based detour routing data.
+- OpenMeteo API            : Fetches real-time weather and wind telemetry.
+- Custom Telemetry Nodes   : Endpoints for hardware comms (/api/serial, /api/telemetry).
+
+[HOW TO INSTALL & START]
 1. Install Node.js from nodejs.org
-2. In this folder, run: npm install
-3. To start, run: npm run dev
+2. Open terminal in the project folder.
+3. Run: npm install
+4. Run: npm run dev
+5. Open browser to http://localhost:3000
