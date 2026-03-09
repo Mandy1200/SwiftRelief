@@ -1,14 +1,17 @@
 {
   "name": "swiftrelief",
+  "name": "swiftrelief",
   "version": "0.1.0",
   "private": true,
   "scripts": {
+  "name": "swiftrelief",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+  "name": "swiftrelief",
     "firebase": "^12.10.0",
     "framer-motion": "^12.23.12",
     "leaflet": "^1.9.4",
@@ -23,6 +26,7 @@
     "sqlite3": "^5.1.7"
   },
   "devDependencies": {
+  "name": "swiftrelief",
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
     "eslint": "^9",
