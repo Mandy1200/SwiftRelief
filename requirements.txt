@@ -1,0 +1,24 @@
+### Swift Relief - System Requirements (JavaScript/Node.js)
+
+Since this project is built with Next.js, we primarily use 'package.json'. 
+However, here is a simplified list of the core engines powering the system:
+
+[RUNTIME]
+- Node.js >= 18.0.0 (The brain that runs the code)
+- NPM >= 9.0.0 (The tool that downloads the parts)
+
+[CORE DEPENDENCIES]
+- next (v15.5.3)           : Main Framework
+- react (v19.1.0)          : UI Engine
+- framer-motion (v12.0)    : High-speed animations
+- leaflet (v1.9.4)         : Digital Map Engine
+- react-leaflet (v5.0)     : Map Connector
+- firebase (v12.10)        : Cloud Database & Login
+- serialport (v13.0)       : Physical Hardware Link
+- sonner (v2.0)            : Notification System
+- tailwindcss (v4.0)       : Visual Styling
+
+[HOW TO INSTALL]
+1. Install Node.js from nodejs.org
+2. In this folder, run: npm install
+3. To start, run: npm run dev
